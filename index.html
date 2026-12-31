@@ -326,35 +326,10 @@
       <p class="manifesto">La tecnologia mi piace quando è <span class="dim">semplice fuori</span> e <span class="red">potente dentro</span>. Niente fronzoli: strumenti giusti, idee chiare, cose che funzionano.</p>
 
       <div class="grid" style="margin-top:44px">
-        <div class="card glass black wide">
+        <div class="card glass black" style="grid-column:1/-1">
           <div class="lab">In questo momento</div>
           <h3>Costruisco con l'AI, ogni giorno</h3>
           <p>App di studio, strumenti personali, automazioni: il modo più veloce per capire una tecnologia è usarla per risolvere un problema vero.</p>
-        </div>
-        <div class="card glass">
-          <div class="lab">Ossessione</div>
-          <div class="num">AI<span class="red">.</span></div>
-          <p>Modelli, agenti e AI locale sul mio Mac.</p>
-        </div>
-        <div class="card glass">
-          <div class="lab">Seguo</div>
-          <div class="num">24/7</div>
-          <p>Novità tech, offerte vere e nuovi chip.</p>
-        </div>
-        <div class="card glass">
-          <div class="lab">Stile</div>
-          <div class="num">B/N<span class="red">●</span></div>
-          <p>Bianco, nero e un solo punto rosso.</p>
-        </div>
-        <div class="card glass">
-          <div class="lab">Regola</div>
-          <div class="num">0</div>
-          <p>Fronzoli. Se non serve, non c'è.</p>
-        </div>
-        <div class="card glass wide">
-          <div class="lab">Curiosità — livello attuale</div>
-          <div class="bar-track"><div class="bar-fill" id="curiosityBar"></div></div>
-          <p>Telefono, computer, smartwatch, chip ARM, modelli AI: se ha un processore, voglio sapere come funziona e quanto consuma.</p>
         </div>
       </div>
     </div>
@@ -465,15 +440,6 @@
       if(!was) row.classList.add('open');
     });
   });
-
-  // curiosity bar on scroll into view
-  var bar=document.getElementById('curiosityBar');
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){
-      es.forEach(function(e){ if(e.isIntersecting){ bar.style.width='96%'; io.disconnect(); } });
-    },{threshold:.4});
-    io.observe(bar);
-  } else { bar.style.width='96%'; }
 
   // copy handles
   var toast=document.getElementById('toast'), toastTimer;
